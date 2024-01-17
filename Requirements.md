@@ -1,0 +1,1 @@
+User stories (different roles), use‐cases, requirements, assumptions.
