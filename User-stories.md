@@ -23,14 +23,30 @@
 - Users can only access the "grade" or "comment" button via the item page.
 # Store Manager
 ## Login
-## Add and remove items
-## Change item details (description, price, image)
-## Look at customer orders
+- Store Managers must have correct username and password.
+- Store Managers must know when they have successfully logged in.
+- (Optional) send warning to admin if store manager login failed.
+## Add, change and remove items
+- Store managers must be able to create new items.
+- Store managers must be able to remove existing items.
+- Store managers must be able to change description, price, image and stock of existing items.
+## Look at customer orders and change status
+- Store managers must be able to view a list of orders, categorized as waiting, shipped, finished or canceled.
+- Store managers must be able to change the status of an order between waiting, shipped, finished and canceled.
 ## View customer information
+- Store managers can view a list of all customers.
+- Store managers can view the details (email, orders) of every customer from anywhere the customer is mentioned.
 # Admin
 ## Login
+- Admin must have correct username and password.
+- Admin must know when they have successfully logged in.
+- (Optional) send warning to admin if admin login failed.
 ## Everything that store manager can do
 ## Add and remove users
+- Admins must be able to add users from a dedicated interface.
+- Admins must be able to remove users from the user-view interface.
 ## Add and remove store managers
-## Add and remove orders
+- Admins must be able to add store managers from a dedicated interface.
+- Admins must be able to remove store managers from the user-view interface.
 ## Reset user passwords
+- Admins must be able to reset (definition of "reset" - TBD) user password.
