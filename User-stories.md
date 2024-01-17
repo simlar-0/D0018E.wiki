@@ -42,7 +42,7 @@
 - Admin must know when they have successfully logged in.
 - (Optional) send warning to admin if admin login failed.
 ## Everything that store manager can do
-## Add and remove users
+## Add and remove customers
 - Admins must be able to add users from a dedicated interface.
 - Admins must be able to remove users from the user-view interface.
 ## Add and remove store managers
