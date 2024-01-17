@@ -1,3 +1,6 @@
+# Anyone
+## Browse items
+- Anyone must be able to browse items.
 # Customer
 ## Register
 - Users must be able to register from anywhere on the website.
@@ -7,7 +10,6 @@
 - Users must have correct username and password.
 - Users must know when they have successfully logged in.
 ## Add items to cart
-- Users must be able to browse items.
 - Users must be able to add between 1 to SOME AMOUNT of copies of the same item in one click.
 - Users must get a confirmation when items are added to their cart.
 - Users must be able to see how many items they have in their cart, from any place in the website.
