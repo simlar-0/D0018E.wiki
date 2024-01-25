@@ -1,6 +1,8 @@
 # Anyone
 ## Browse items
 - Anyone must be able to browse items.
+## View Product
+- Anyone must be able to look at a product description, price and reviews.
 # Customer
 ## Register
 - Users must be able to register from anywhere on the website.
