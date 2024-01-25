@@ -13,7 +13,6 @@
 
 |Exit Conditions|
 |-|
-|Site closed|
 |Clicked on "view cart"|
 |Clicked on "my profile"|
 |Clicked on "register"|
