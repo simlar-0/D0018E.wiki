@@ -1,4 +1,4 @@
-# Use Case: Browse
+# Use Case: Customer login
 
 |Participating Actors|
 |-|
