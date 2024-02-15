@@ -18,5 +18,5 @@
 ## Event Flow
 1. Type in email and password.
 2. Press login.
-3. If credentials are correct, go to store page.
+3. If credentials are correct, go to profile page.
 4. If credentials are incorrect, show error message.
