@@ -13,6 +13,8 @@
 |-|
 |Clicked on "view cart"|
 |Clicked on "store icon"|
+|Clicked on "Register new account"|
+|Clicked on "Forgot your password?"|
 |Login completed|
 
 ## Event Flow
