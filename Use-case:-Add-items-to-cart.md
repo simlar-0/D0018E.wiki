@@ -1,4 +1,4 @@
-# Use Case: Customer login
+# Use case: Add items to cart
 
 |Participating Actors|
 |-|
@@ -6,19 +6,12 @@
 
 |Entry Conditions|
 |-|
-|Landing page|
-|Permanent link in navbar|
+|Clicked on "Add to cart" from product information page|
 
 |Exit Conditions|
 |-|
-|Clicked on "view cart"|
-|Clicked on "store icon"|
-|Clicked on "Register new account"|
-|Clicked on "Forgot your password?"|
-|Login completed|
 
 ## Event Flow
-1. Type in email and password.
-2. Press login.
-3. If credentials are correct, go to profile page.
-4. If credentials are incorrect, show error message.
+1. (Optional) Choose amount.
+2. Click on "Add to cart".
+3. Item is added to cart.
