@@ -1,4 +1,4 @@
-# Use Case: User Viewing Interface (Admin)
+# Use Case: Customer List (Admin)
 
 |Participating Actors|
 |-|
