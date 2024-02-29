@@ -1,4 +1,4 @@
-# Use Case: Customer List (Admin)
+# Use Case: Delete Customer (Admin)
 
 |Participating Actors|
 |-|
