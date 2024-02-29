@@ -31,7 +31,7 @@
 6. Change a product (in cart): change all fields except image
 7. Logout
 ### Customer
-1. Login as the first customer again.
+1. Login as the first customer again (`new@demo.ltu`).
 2. View orders, see that the status changed by the manager is updated.
 3. Add a newly added product to cart.
 4. Add a newly changed product to cart.
@@ -41,7 +41,7 @@
 1. login as admin `admin@demo.ltu`.
 2. Show role separation is working:
    1. Open customer view list.
-   2. Remove the customer we registered before.
+   2. Remove the customer we registered before (`new@demo.ltu`).
    3. Change the information of `customer1@demo.ltu`.
 3. Logout.
 ### Customer
