@@ -19,8 +19,6 @@ The isolation of Customer and Manager user roles into separate tables, along wit
 
 See the E-R diagram below.
 
-Database schema:
-
 ![](https://github.com/simlar-0/D0018E/blob/main/docs/db_schema_img.png?raw=true)
 
 
