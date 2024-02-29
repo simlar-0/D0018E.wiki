@@ -1,4 +1,4 @@
-# Use Case: Viewing product inventory (Admin and store manager)
+# Use Case: Viewing product inventory
 
 |Participating Actors|
 |-|
