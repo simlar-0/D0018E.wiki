@@ -7,7 +7,7 @@
 3. Prepare an image to be used for a new product.
 ## During Demo
 1. Open three incognito browsers.
-### Browser 1
+### Browser 1 (Customer)
 1. Register new user `new@demo.ltu`.
 2. Edit profile.
 3. Show that the profile changed.
@@ -19,7 +19,7 @@
    4. Update cart.
    5. Checkout.
 5. Repeat step 4.
-### Browser 2
+### Browser 2 (Manager)
 1. Login as manager `manager@demo.ltu`.
 2. Show role separation is working:
    1. Open customer view list.
@@ -29,12 +29,12 @@
 4. Add a product with prepare image.
 5. Change a product (not in cart): change all fields except image
 6. Change a product (in cart): change all fields except image
-### Browser 1
+### Browser 1 (Customer)
 1. View orders, see that the status changed by the manager is updated.
 2. Add a newly added product to cart.
 3. Add a newly changed product to cart.
 4. Checkout.
-### Browser 3
+### Browser 3 (Admin)
 1. login as admin `admin@demo.ltu`.
 2. Show role separation is working:
    1. Open customer view list.
