@@ -45,7 +45,7 @@
 - Admin must know when they have successfully logged in.
 ## Everything that store manager can do
 ## Edit and remove customers
-- Admins must be able to editusers from a dedicated interface.
+- Admins must be able to edit users from a dedicated interface.
 - Admins must be able to remove users from the user-view interface.
 ## Add and remove store managers
 - Admins must be able to add store managers from a dedicated interface.
