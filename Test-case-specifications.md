@@ -71,7 +71,7 @@
 
         Then I should be added to the DB
 
-# Feature: Customer profile
+## Feature: Customer profile
 
     Scenario: View Orders
         Given I am logged in as a customer
@@ -91,7 +91,7 @@
 
         Then My details should be updated
 
-# Feature: Cart
+## Feature: Cart
 
     Scenario: Add to cart
         Given I am logged in as a customer
@@ -137,7 +137,7 @@
 
         Then All items should be removed from my cart
 
-# Feature: Review
+## Feature: Review
 
     Scenario: Leave a review
         Given I am logged in as a customer
@@ -154,7 +154,7 @@
 
         Then If I have given a comment, then the comment should be added to the product
 
-# Feature: Management of products
+## Feature: Management of products
     Scenario: Show a list of products
         Given I am logged in as a manager or admin
 
@@ -206,7 +206,7 @@
 
         Then The product status should be changed
 
-Feature: Management of orders
+## Feature: Management of orders
     Scenario: Load order list
         Given I am logged in as an admin or store manager
 
@@ -230,7 +230,7 @@ Feature: Management of orders
         And the page will update accordingly
 
 
-# Feature: Management of customers
+## Feature: Management of customers
     Scenario: Show a list of customers
         Given I am logged in as a manager
         
