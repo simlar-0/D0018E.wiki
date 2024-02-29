@@ -21,7 +21,6 @@
 - Users must be able to access checkout from cart view.
 ## Checkout
 - Users must enter valid address and credit card details.
-- Users get a confirmation and an email when their purchase is successful.
 ## Add grades and comments
 - Users may only grade and comment products they have previously purchased.
 - Users can only access the "grade" or "comment" button via the item page.
@@ -44,10 +43,9 @@
 ## Login
 - Admin must have correct username and password.
 - Admin must know when they have successfully logged in.
-- (Optional) send warning to admin if admin login failed.
 ## Everything that store manager can do
-## Add and remove customers
-- Admins must be able to add users from a dedicated interface.
+## Edit and remove customers
+- Admins must be able to editusers from a dedicated interface.
 - Admins must be able to remove users from the user-view interface.
 ## Add and remove store managers
 - Admins must be able to add store managers from a dedicated interface.
