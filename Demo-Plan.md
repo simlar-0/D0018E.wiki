@@ -26,7 +26,7 @@
    2. Try to remove a customer (should not work).
 3. Manage orders:
    1. Change order status of `new@customer.ltu`.
-4. Add a product with prepare image.
+4. Add a product with prepared image.
 5. Change a product (not in cart): change all fields except image
 6. Change a product (in cart): change all fields except image
 7. Logout
