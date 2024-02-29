@@ -9,7 +9,7 @@
 1. Open three incognito browsers.
 ### Browser 1
 1. Register new user `new@demo.ltu`.
-2. Add some (at least 3) products to cart, with different amounts each.
+2. Add some (at least 3) products to cart, with different amounts each. Try to add more than available in stock.
 3. Go to cart:
    1. Increase the amount of one product.
    2. Decrease the amount of another product to 0.
