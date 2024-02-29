@@ -32,11 +32,12 @@
 7. Logout
 ### Customer
 1. Login as the first customer again (`new@demo.ltu`).
-2. View orders, see that the status changed by the manager is updated.
-3. Add a newly added product to cart.
-4. Add a newly changed product to cart.
-5. Checkout.
-6. Logout.
+2. Show that the old cart is loaded in.
+3. View orders, see that the status changed by the manager is updated.
+4. Add a newly added product to cart.
+5. Add a newly changed product to cart.
+6. Checkout.
+7. Logout.
 ### Admin
 1. login as admin `admin@demo.ltu`.
 2. Show role separation is working:
