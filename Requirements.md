@@ -1,5 +1,7 @@
 # Assumptions
-- Security is not important in this project, no measures will be taken to protect data or prevent malicious activity.
+- Security is not important in this project, no measures will be taken to protect data or prevent malicious activity. Any measures taken are purely intended as training on best practices (such as password hashing), and should NOT be seen as secure.
+- No returns or refunds are supported.
+- No compliance with GDPR or any similar privacy-oriented regulation.
 # Requirements
 - Minimalistic website
 - The database should (at least) contain tables for Assets, Customers and Orders.
