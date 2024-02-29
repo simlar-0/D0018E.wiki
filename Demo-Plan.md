@@ -37,7 +37,8 @@
 4. Add a newly added product to cart.
 5. Add a newly changed product to cart.
 6. Checkout.
-7. Logout.
+7. Go to orders.
+8. Logout.
 ### Admin
 1. login as admin `admin@demo.ltu`.
 2. Show role separation is working:
